@@ -1,0 +1,6 @@
+# OniJus — exemplos MCP
+> Gestão de escritório de advocacia: CRM jurídico, triagem por WhatsApp com IA, prazos, consultas CNJ e organização de casos, com sigilo e decisão humana.
+- Site: https://onijus.com.br/
+- Guia para assistentes: https://onijus.com.br/llms.txt
+- Índice CodeCrew: https://github.com/FernandoOlm/codecrew-solucoes-ia-mcp-api
+- Exemplos fictícios; nada aqui é parecer jurídico.
